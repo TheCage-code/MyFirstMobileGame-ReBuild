@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Ground
+  - Enemy
+  - PlayerFoot
+  - enemyHEad
+  - enemyBody
+  - ground2
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Player
+    uniqueID: 3550850017
+    locked: 0
+  - name: ground1
+    uniqueID: 1691323787
+    locked: 0
+  - name: ground2
+    uniqueID: 1742266753
+    locked: 0
+  - name: bg
+    uniqueID: 4282420037
+    locked: 0
+  - name: enemy
+    uniqueID: 3218759625
+    locked: 0
+  m_RenderingLayers:
+  - Default
